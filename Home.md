@@ -2,8 +2,6 @@
 
 # *Team Name: Group 6*
 
-***
-
 Department of Electrical & Computer Engineering, North South University, Bangladesh.
 
 ## Team Members:
