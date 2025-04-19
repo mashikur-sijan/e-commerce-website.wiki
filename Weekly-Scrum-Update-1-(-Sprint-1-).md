@@ -4,7 +4,7 @@
 ## Frequency & Meeting Length
 Weekly 1 hour
 
-## Daily Task Progress: 
+## Weekly Task Progress: 
 1. MNL: Home Page (Navbar, Displaying Products, Admin Panel)
 2. MSKR: Cart (Add items, total price)
 3. LTFL: Check out
