@@ -8,8 +8,8 @@ Consistent coding style ensures readability and maintainability across the codeb
 
 2. Naming Conventions:
 
->2.1 Variables:
+>* 2.1 Variables:
 
-> > Use snake_case for variable names. Start with a lowercase letter or an underscore.
+> >*  Use snake_case for variable names. Start with a lowercase letter or an underscore.
 
-> > Choose descriptive and meaningful names that convey the purpose of the variable
+> >*  Choose descriptive and meaningful names that convey the purpose of the variable
