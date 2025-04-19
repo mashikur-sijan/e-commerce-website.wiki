@@ -5,5 +5,5 @@
 Weekly 1 hour
 
 ## Weekly Task Progress: 
-1. MNL & MSKR: Form (Registration, Login, user database, user exist or not, password hassing, users redirection)
+1. MNL, MSKR & SFT: Form (Registration, Login, user database, user exist or not, password hassing, users redirection)
 
