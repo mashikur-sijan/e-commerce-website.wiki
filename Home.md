@@ -4,7 +4,7 @@
 
 ***
 
-# Department of Electrical & Computer Engineering, North South University, Bangladesh.
+Department of Electrical & Computer Engineering, North South University, Bangladesh.
 
 ## Team Members:
 1. Sifat Arifen 2012621642
