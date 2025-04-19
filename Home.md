@@ -1,4 +1,4 @@
-####  **Welcome to the E-commerce website (Auto World)**
+### **Welcome to the E-commerce website (Auto World)**
 
 # *Team Name: Group 6*
 
