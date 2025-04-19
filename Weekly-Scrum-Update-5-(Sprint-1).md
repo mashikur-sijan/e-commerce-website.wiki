@@ -4,6 +4,6 @@
 ## Frequency & Meeting Length
 Weekly 1 hour
 
-## Daily Task Progress: 
+## Weekly Task Progress: 
 1. MNL & MSKR: Form (Registration, Login, user database, user exist or not, password hassing, users redirection)
 
