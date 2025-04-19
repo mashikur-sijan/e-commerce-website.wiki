@@ -1,6 +1,6 @@
-## **Welcome to the E-commerce website (Auto World)**
+# **Welcome to the E-commerce website (Auto World)**
 
-# *Team Name: Group 6*
+## *Team Name: Group 6*
 
 Department of Electrical & Computer Engineering, North South University, Bangladesh.
 
