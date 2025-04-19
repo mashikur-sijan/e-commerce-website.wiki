@@ -4,7 +4,7 @@
 ## Frequency & Meeting Length
 Weekly 1 hour
 
-## Daily Task Progress: 
+## Weekly Task Progress: 
 1. MNL: Index, Common_Function (main functions, search, display all products, and more details).
 2. MSKR: Admin (edit, update, delete)
 3. SFT & LTFT: User (confirm payment, delete)
