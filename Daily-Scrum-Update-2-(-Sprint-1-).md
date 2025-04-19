@@ -7,4 +7,4 @@ Weekly 1 hour
 ## Daily Task Progress: 
 1. MNL: Home Page (Categories & Brand Form, Database)
 2. MSKR: Cart (update, remove)
-3. SFT: Payment (Insert, Delete)
+3. SFT & LTFL: Payment (Insert, Delete)
