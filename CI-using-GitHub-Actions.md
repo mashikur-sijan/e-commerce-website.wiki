@@ -33,3 +33,8 @@ But first, let’s talk through some of the benefits of using GitHub Actions—b
 Be clear about what a CI/CD pipeline is and should do. This is a simple note, but important. A CI pipeline runs when code changes and should make sure all of our changes work with the rest of the code when it’s integrated. It should also compile our code, run tests, and check that it’s functional. A CD pipeline goes one step further and deploys the built code into production.
 
 ![307712205-4e05fde9-bdd9-4005-85ad-e94f41a9dead](https://github.com/user-attachments/assets/648b3a8e-bb32-42ba-94ef-2a84dfa9f402)
+
+### References:
+https://docs.github.com/en/actions/about-github-actions/about-continuous-integration-with-github-actions
+https://github.blog/enterprise-software/ci-cd/build-ci-cd-pipeline-github-actions-four-steps/
+https://medium.com/nimbella/ci-cd-pipeline-with-github-actions-71abd144ddb4
