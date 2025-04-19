@@ -5,5 +5,5 @@
 Weekly 1 hour
 
 ## Weekly Task Progress: 
-1. MNL & MSKR: Fixing all errors.
+1. MNL, MSKR & SFT: Fixing all errors.
 
